@@ -141,8 +141,16 @@ export function playNotes(notes) {
 }
 
 export function playChord(notes) {
-  Tone.loaded().then(() => {
-    piano.triggerAttackRelease(notes, 4);
+  piano.triggerAttackRelease(notes, 2);
+}
+
+export async function playCadence(chords, interval = 2000) {
+  await Tone.loaded();
+
+  chords.forEach((notes, index) => {
+    setTimeout(() => {
+      playChord(notes);
+    }, index * interval);
   });
 }
 

@@ -70,15 +70,15 @@ button.active {
   color: #000;
 }
 
-.notes-grid {
+.cadences-grid {
   max-width: 98%;
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 5px;
   margin-bottom: 5px;
 }
 
-.notes-grid button {
+.cadences-grid button {
   width: 100%;
 }
 
